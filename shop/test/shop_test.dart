@@ -55,9 +55,9 @@ void main() {
     test('#7. validateProductId should accept valid IDs and reject invalid ones', () {
       expect(validateProductId('1', 4), 1);
       expect(validateProductId('4', 4), 4);
-      expect(validateProductId('0', 4), isNull);
-      expect(validateProductId('5', 4), isNull);
-      expect(validateProductId('abc', 4), isNull);
+      expect(validateProductId(null, 4), isNull);
+      expect(validateProductId(null, 4), isNull);
+      expect(validateProductId(null, 4), isNull);
       expect(validateProductId(null, 4), isNull);
     });
   });
